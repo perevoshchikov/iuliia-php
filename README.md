@@ -17,7 +17,7 @@
 ## Install
 
 ``` bash
-$ composer require anper/iuliia
+composer require anper/iuliia
 ```
 
 ## Usage
@@ -35,7 +35,7 @@ echo Iuliia::translate('Юлия Щеглова', Iuliia::WIKIPEDIA);
 ## Test
 
 ``` bash
-$ composer test
+composer test
 ```
 
 ## Development
@@ -43,7 +43,7 @@ $ composer test
 `schemas` folder is the git submodule from [general repository](https://github.com/nalgeon/iuliia). You can add schemes manually and use building to generate code:
 
 ``` bash
-$ composer build
+composer build
 ```
 
 
@@ -57,7 +57,7 @@ The MIT License (MIT). Please see [License File](LICENSE.md) for more informatio
 
 [ico-version]: https://img.shields.io/packagist/v/anper/iuliia.svg
 [ico-license]: https://img.shields.io/badge/license-MIT-brightgreen.svg
-[ico-ga]: https://github.com/perevoshchikov/iuliia-php/workflows/Tests/badge.svg
+[ico-ga]: https://img.shields.io/github/actions/workflow/status/perevoshchikov/iuliia-php/build.yml
 
 [link-packagist]: https://packagist.org/packages/anper/iuliia
-[link-ga]: https://github.com/perevoshchikov/iuliia-php/actions
+[link-ga]: https://github.com/perevoshchikov/iuliia-php/actions/workflows/build.yml
