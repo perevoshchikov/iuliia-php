@@ -15,11 +15,11 @@ jobs:
     name: Code style
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Install PHP
         uses: shivammathur/setup-php@v2
         with:
-          php-version: 8.5
+          php-version: 8.6
           tools: composer:v2
       - name: Install dependencies
         run: composer update --no-ansi --no-interaction --no-progress --prefer-dist
@@ -33,11 +33,11 @@ jobs:
     name: Static analysis
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Install PHP
         uses: shivammathur/setup-php@v2
         with:
-          php-version: 8.5
+          php-version: 8.6
           tools: composer:v2
           coverage: xdebug
       - name: Install dependencies
@@ -53,11 +53,11 @@ jobs:
       max-parallel: 15
       matrix:
         operating-system: [ ubuntu-latest ]
-        php-versions: [ '7.3', '7.4', '8.0', '8.1', '8.2', '8.3', '8.4', '8.5' ]
+        php-versions: [ '7.3', '7.4', '8.0', '8.1', '8.2', '8.3', '8.4', '8.5', '8.6' ]
     name: Unit tests on PHP ${{ matrix.php-versions }}
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Install PHP
         uses: shivammathur/setup-php@v2
         with:
